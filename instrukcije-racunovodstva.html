@@ -21,7 +21,17 @@
         uPlus <span class="logo-handwriting">s Nives Lovrić</span>
       </a>
       <div class="nav-links">
-        <a href="index.html#usluge">Usluge</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" onclick="toggleNavDropdown(this)" aria-expanded="false">
+            Usluge
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="pausalni-obrti.html">Paušalni obrti</a>
+            <a href="proracunsko-racunovodstvo.html">Proračunsko računovodstvo</a>
+            <a href="instrukcije-racunovodstva.html">Instrukcije iz računovodstva</a>
+          </div>
+        </div>
         <a href="#kontakt">Kontakt</a>
       </div>
     </div>
@@ -30,17 +40,20 @@
   <div class="page-hero-content">
     <a href="index.html#usluge" class="page-hero-back">&larr; Sve usluge</a>
     <div class="label">Usluge</div>
-    <h1>Instrukcije iz <span class="h2-underline">računovodstva</span> za učenike srednjih škola</h1>
-    <p class="page-hero-lead">Individualne i grupne instrukcije iz računovodstva namijenjene su učenicima srednjih ekonomskih škola kojima je potrebna dodatna podrška u svladavanju gradiva, pripremi za ispite ili rješavanju računovodstvenih zadataka.</p>
-    <a href="#kontakt" class="btn-hero-cta">
-      Kontaktirajte me
-      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    <div class="page-hero-split">
+      <h1>Instrukcije iz <span class="h2-underline">računovodstva</span> za učenike srednjih škola</h1>
+      <div class="page-hero-side">
+        <p class="page-hero-lead">Individualne i grupne instrukcije iz računovodstva namijenjene su učenicima srednjih ekonomskih škola kojima je potrebna dodatna podrška u svladavanju gradiva, pripremi za ispite ili rješavanju računovodstvenih zadataka.</p>
+      </div>
+    </div>
+    <a href="#pregled" class="scroll-down" aria-label="Pomakni se dolje">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
     </a>
   </div>
 </div>
 
 <!-- SERVICE CONTENT -->
-<section class="svc-content">
+<section class="svc-content" id="pregled">
   <div class="svc-content-inner">
 
     <div class="svc-intro">
@@ -53,7 +66,7 @@
         </div>
 
         <div class="why-card">
-          <div class="why-stat">praksa</div>
+          <div class="why-stat">Praksa</div>
           <div class="why-title">Poveznica sa stvarnim poslovanjem</div>
           <p class="why-desc">Cilj nije samo riješiti zadatak, već razviti razumijevanje računovodstvene logike i samostalnost u radu.</p>
         </div>
@@ -65,7 +78,7 @@
         </div>
 
         <div class="why-card">
-          <div class="why-stat">max 3</div>
+          <div class="why-stat">Max 3</div>
           <div class="why-title">Individualno ili grupno</div>
           <p class="why-desc">Rad u manjim grupama do najviše tri učenika, pod uvjetom da se obrađuje isto gradivo.</p>
         </div>
@@ -326,6 +339,26 @@
     </div>
   </div>
 </footer>
+
+<script>
+function toggleNavDropdown(btn) {
+  var dd = btn.closest('.nav-dropdown');
+  var isOpen = dd.classList.contains('open');
+  document.querySelectorAll('.nav-dropdown.open').forEach(function (el) {
+    if (el !== dd) { el.classList.remove('open'); el.querySelector('.nav-dropdown-trigger').setAttribute('aria-expanded', 'false'); }
+  });
+  dd.classList.toggle('open', !isOpen);
+  btn.setAttribute('aria-expanded', String(!isOpen));
+}
+document.addEventListener('click', function (e) {
+  document.querySelectorAll('.nav-dropdown.open').forEach(function (dd) {
+    if (!dd.contains(e.target)) {
+      dd.classList.remove('open');
+      dd.querySelector('.nav-dropdown-trigger').setAttribute('aria-expanded', 'false');
+    }
+  });
+});
+</script>
 
 </body>
 </html>
