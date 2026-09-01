@@ -6,6 +6,10 @@
   <title>uPlus s Nives Lovrić — Knjigovodstvo za paušalne obrtnike</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Dancing+Script:wght@600&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -17,10 +21,7 @@
   <nav>
     <div class="nav-wrap">
       <a href="#" class="logo">
-        <div class="logo-mark">
-          <img src="images/icon.png" alt="uPlus logo" />
-        </div>
-        uPlus <span class="logo-handwriting">s Nives Lovrić</span>
+        <img src="images/logo-uplus-nav.png" alt="uPlus s Nives Lovrić" class="nav-logo-img" />
       </a>
       <div class="nav-links">
         <div class="nav-dropdown">
@@ -34,8 +35,12 @@
             <a href="instrukcije-racunovodstva.html">Instrukcije iz računovodstva</a>
           </div>
         </div>
+        <a href="o-meni.html">O meni</a>
         <a href="#kontakt">Kontakt</a>
       </div>
+      <button type="button" class="nav-hamburger" onclick="toggleMobileNav(this)" aria-label="Otvori izbornik" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </nav>
 
@@ -48,8 +53,7 @@
         <div class="hero-mobile-photo">
           <img src="images/658877332_837743762664508_3341075905555478925_n.jpg" alt="Nives Lovrić" class="mslide s1" />
           <img src="images/695102460_871176642654553_2576258027166777360_n.jpg" alt="Nives Lovrić" class="mslide s2" />
-          <img src="images/680812258_863120233460194_6010652673970781701_n.jpg" alt="Nives Lovrić" class="mslide s3" />
-          <img src="images/647427024_820966907675527_3157216816261283472_n.jpg" alt="Nives Lovrić" class="mslide s4" />
+          <img src="images/695102460_871176642654553_2576258027166777362_n.jpg" alt="Nives Lovrić" class="mslide s3" />
         </div>
       </div>
     </div>
@@ -58,51 +62,10 @@
   <div class="person-wrap">
     <img src="images/658877332_837743762664508_3341075905555478925_n.jpg" alt="Nives Lovrić" class="person-slide" />
     <img src="images/695102460_871176642654553_2576258027166777360_n.jpg" alt="Nives Lovrić" class="person-slide" />
-    <img src="images/680812258_863120233460194_6010652673970781701_n.jpg" alt="Nives Lovrić" class="person-slide" />
-    <img src="images/647427024_820966907675527_3157216816261283472_n.jpg" alt="Nives Lovrić" class="person-slide" />
+    <img src="images/695102460_871176642654553_2576258027166777362_n.jpg" alt="Nives Lovrić" class="person-slide" />
   </div>
 
 </div><!-- end .above-fold -->
-
-<!-- KOME MOGU POMOĆI -->
-<section class="audience-section" id="kome-mogu-pomoci">
-  <div class="audience-inner">
-    <div class="services-head">
-      <div class="label">Kome mogu pomoći</div>
-      <h2 class="h2">Svaki klijent dobiva <span class="h2-underline">pristup</span> kakav <span class="h2-underline">zaslužuje</span>.</h2>
-    </div>
-    <div class="audience-grid">
-
-      <div class="audience-card">
-        <div class="audience-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><path d="M16 3H8a2 2 0 0 0-2 2v2h12V5a2 2 0 0 0-2-2z"/></svg>
-        </div>
-        <h3 class="audience-title">Paušalni obrtnici</h3>
-        <p class="audience-desc">Otvaranje obrta, savjetovanje i kontinuirana podrška — sve na jednom mjestu.</p>
-        <a href="#kontakt" class="audience-link">Saznajte više <span>&rarr;</span></a>
-      </div>
-
-      <div class="audience-card">
-        <div class="audience-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-        </div>
-        <h3 class="audience-title">Škole i proračunski korisnici</h3>
-        <p class="audience-desc">Plaće, COP, JOPPD, financijski izvještaji — točno i u roku.</p>
-        <a href="#kontakt" class="audience-link">Saznajte više <span>&rarr;</span></a>
-      </div>
-
-      <div class="audience-card">
-        <div class="audience-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-        </div>
-        <h3 class="audience-title">Učenici</h3>
-        <p class="audience-desc">Individualne i grupne instrukcije iz računovodstva — jasno, strpljivo i u vašem tempu.</p>
-        <a href="https://instrukcijeoglasnik.com/" target="_blank" class="audience-link">Saznajte više <span>&rarr;</span></a>
-      </div>
-
-    </div>
-  </div>
-</section>
 
 <!-- ZAŠTO UPLUS -->
 <section class="why-section">
@@ -119,7 +82,7 @@
         </div>
         <div class="why-stat">10+</div>
         <div class="why-title">godina iskustva</div>
-        <p class="why-desc">Dugogodišnja praksa u privatnom i javnom sektoru.</p>
+        <p class="why-desc">Dugogodišnji rad na poziciji voditeljice računovodstva u proračunskom sektoru.</p>
       </div>
 
       <div class="why-card">
@@ -137,7 +100,7 @@
         </div>
         <div class="why-stat">Brzo</div>
         <div class="why-title">Brza komunikacija</div>
-        <p class="why-desc">Pitanja ne čekaju — odgovaramo jasno i u kratkom roku.</p>
+        <p class="why-desc">Pitanja ne čekaju — odgovaram jasno i u kratkom roku.</p>
       </div>
 
       <div class="why-card">
@@ -146,7 +109,7 @@
         </div>
         <div class="why-stat">Ured</div>
         <div class="why-title">Vlastiti poslovni prostor</div>
-        <p class="why-desc">Primamo klijente u vlastitom uredu u Zaprešiću — po dogovoru.</p>
+        <p class="why-desc">Primam klijente u vlastitom uredu u Zaprešiću — po dogovoru.</p>
       </div>
 
     </div>
@@ -177,7 +140,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             </div>
             <div class="proc-ph-label">Upit</div>
-            <div class="proc-ph-sub">Javljate se, mi odgovaramo.</div>
+            <div class="proc-ph-sub">Javljate se, ja odgovaram.</div>
           </div>
         </div>
         <div class="process-img" data-step="2">
@@ -187,7 +150,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="14" x2="8" y2="14"/><line x1="12" y1="14" x2="12" y2="14"/><line x1="8" y1="18" x2="8" y2="18"/><line x1="12" y1="18" x2="12" y2="18"/></svg>
             </div>
             <div class="proc-ph-label">Konzultacije</div>
-            <div class="proc-ph-sub">Upoznajemo vaše poslovanje.</div>
+            <div class="proc-ph-sub">Upoznajem vaše poslovanje.</div>
           </div>
         </div>
         <div class="process-img" data-step="3">
@@ -197,7 +160,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/><line x1="12" y1="11" x2="12" y2="17"/><line x1="9" y1="14" x2="15" y2="14"/></svg>
             </div>
             <div class="proc-ph-label">Materijali / Podrška</div>
-            <div class="proc-ph-sub">Vi šaljete, mi sređujemo.</div>
+            <div class="proc-ph-sub">Vi šaljete, ja sređujem.</div>
           </div>
         </div>
       </div>
@@ -213,12 +176,12 @@
       <div class="process-steps">
         <div class="process-step active" data-step="1">
           <h3 class="proc-title">Upit</h3>
-          <p class="proc-desc">Kontaktirajte me putem e-maila ili telefona. Dogovorimo prvi susret i brzo utvrdimo što vaš posao treba — bez dugih čekanja.</p>
+          <p class="proc-desc">Kontaktirajte me putem e-maila ili telefona. Dogovaram prvi susret i brzo utvrđujem što vaš posao treba — bez dugih čekanja.</p>
           <a href="#kontakt" class="btn btn-primary">Pošaljite upit</a>
         </div>
         <div class="process-step" data-step="2">
           <h3 class="proc-title">Konzultacije</h3>
-          <p class="proc-desc">Prolazimo kroz detalje vašeg poslovanja — vrstu djelatnosti, rokove i posebnosti. Prilagođavamo svaku uslugu upravo vašim potrebama.</p>
+          <p class="proc-desc">Prolazim kroz detalje vašeg poslovanja — vrstu djelatnosti, rokove i posebnosti. Prilagođavam svaku uslugu upravo vašim potrebama.</p>
         </div>
         <div class="process-step" data-step="3">
           <h3 class="proc-title">Materijali / Podrška</h3>
@@ -230,15 +193,6 @@
   </div>
 </section>
 -->
-
-<!-- PROOF STRIP -->
-<div class="proof-strip">
-  <span class="proof-item"><span class="proof-check">✓</span> 10+ godina iskustva</span>
-  <span class="proof-divider"></span>
-  <span class="proof-item"><span class="proof-check">✓</span> Vlastiti ured u Zaprešiću</span>
-  <span class="proof-divider"></span>
-  <span class="proof-item"><span class="proof-check">✓</span> Online i uživo podrška</span>
-</div>
 
 <!-- USLUGE -->
 <section class="usluge-section" id="usluge">
@@ -275,94 +229,6 @@
 </section>
 
 </div><!-- end .yellow-zone -->
-
-
-<!-- O MENI -->
-<section class="omeni-section">
-  <div class="container">
-    <div class="omeni-head">
-      <div class="label">O meni</div>
-      <h2 class="h2"><span class="h2-underline">Nives Lovrić</span>, <span class="omeni-title-light">mag. oecc.</span></h2>
-    </div>
-    <div class="omeni-bento">
-
-      <!-- Left: photo + identity -->
-      <div class="omeni-left">
-        <div class="omeni-id">
-          <div class="omeni-name">Nives Lovrić</div>
-          <div class="omeni-role">Vlasnica i osnivačica · uPlus</div>
-        </div>
-        <div class="omeni-photo-area">
-          <img src="images/658877332_837743762664508_3341075905555478925_n.jpg" alt="Nives Lovrić" class="omeni-photo" />
-          <div class="omeni-photo-fade"></div>
-          <div class="omeni-photo-inset" onclick="document.getElementById('vizitka-lb').classList.add('open')" style="cursor:zoom-in;">
-            <img src="images/VIZITKA.jpg" alt="Vizitka — Nives Lovrić" />
-          </div>
-        </div>
-      </div>
-
-      <!-- Top right: credentials -->
-      <div class="omeni-bio">
-        <button class="bio-bookmark" onclick="document.getElementById('bio-modal').classList.add('open')" aria-label="Pročitajte cijelu biografiju">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-        </button>
-        <div class="cred-list">
-
-          <div class="cred-item">
-            <div class="cred-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-            </div>
-            <div class="cred-body">
-              <div class="cred-label">Obrazovanje</div>
-              <div class="cred-text">Magistra ekonomije · pedagoško obrazovanje, Filozofski fakultet</div>
-            </div>
-          </div>
-
-          <div class="cred-item">
-            <div class="cred-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-            </div>
-            <div class="cred-body">
-              <div class="cred-label">Iskustvo</div>
-              <div class="cred-text">10+ godina u računovodstvu · voditeljica računovodstva u proračunskom sektoru</div>
-            </div>
-          </div>
-
-          <div class="cred-item">
-            <div class="cred-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-            </div>
-            <div class="cred-body">
-              <div class="cred-label">Obrt uPlus</div>
-              <div class="cred-text">3+ godine kao vlasnica vlastitog obrta · savjetovanje, računovodstvo i instrukcije</div>
-            </div>
-          </div>
-
-          <div class="cred-item">
-            <div class="cred-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </div>
-            <div class="cred-body">
-              <div class="cred-label">Ured</div>
-              <div class="cred-text">Vlastiti poslovni prostor u Zaprešiću · savjetovanja i instrukcije online ili uživo</div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Bottom right: approach -->
-      <div class="omeni-approach">
-        <h3 class="omeni-approach-title">Moj pristup</h3>
-        <p>Dostupnost, povjerenje i prijateljski pristup ono su po čemu želim da me klijenti prepoznaju.</p>
-        <p>Vjerujem da su kvalitetna komunikacija i međusobno povjerenje temelj svake uspješne suradnje.</p>
-        <p>Svojim klijentima pristupam profesionalno, uz želju da suradnja bude jednostavna, jasna i ugodna.</p>
-        <a href="#kontakt" class="btn btn-white">Kontaktirajte me</a>
-      </div>
-
-    </div>
-  </div>
-</section>
 
 
 <!-- TESTIMONIALS -->
@@ -486,13 +352,13 @@
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
-          <span>Kako se dogovaramo oko termina za savjetovanje?</span>
+          <span>Kako dogovaram termin za savjetovanje?</span>
           <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
         </button>
         <div class="faq-body">
           <div class="faq-inner">
             <p>Termin savjetovanja dogovara se unaprijed, prema vašim potrebama i dostupnim terminima.</p>
-            <p>Savjetovanja su moguća u poslovnom prostoru ili online.</p>
+            <p>Savjetovanja su moguća isključivo u poslovnom prostoru.</p>
             <p>Za dogovor termina slobodno pošaljite upit putem e-maila ili kontakt obrasca.</p>
           </div>
         </div>
@@ -513,7 +379,7 @@
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
-          <span>Održavate li instrukcije online ili samo uživo?</span>
+          <span>Gdje se održavaju instrukcije?</span>
           <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
         </button>
         <div class="faq-body">
@@ -624,16 +490,10 @@
   <div class="footer-top">
     <div class="footer-brand">
       <div class="logo">
-        <div class="logo-mark">
-          <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="3" y="3" width="10" height="15" rx="2" fill="white"/>
-            <rect x="3" y="20" width="6" height="4" rx="1" fill="white" opacity=".6"/>
-            <rect x="15" y="3" width="8" height="8" rx="2" fill="white" opacity=".9"/>
-          </svg>
-        </div>
-        uPlus <span class="logo-handwriting">s Nives Lovrić</span>
+        <img src="images/logo-uplus-footer-white.png" alt="uPlus s Nives Lovrić — obrt za knjigovodstvo i savjetovanje" class="footer-logo-img" />
       </div>
-      <p>uPlus s Nives Lovrić, obrt za knjigovodstvo i savjetovanje, vl. Nives Lovrić, Zaprešić, Trg mladosti 13</p>
+      <p>uPlus s Nives Lovrić<br />obrt za knjigovodstvo i savjetovanje<br />vl. Nives Lovrić<br />Zaprešić, Trg mladosti 13</p>
+      <p>OIB: 66920625883<br />MBS: 98615190</p>
     </div>
     <div class="footer-col">
       <h4>Usluge</h4>
@@ -656,15 +516,19 @@
             Facebook
           </a>
         </li>
+        <li>
+          <a href="https://www.instagram.com/instrukcije.zapresic?utm_source=qr&igsi=NDk5aWM4ZmVuajhm" target="_blank" aria-label="Instagram stranica" style="display:inline-flex;align-items:center;gap:8px;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            Instagram
+          </a>
+        </li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
     <p class="footer-legal">&copy; 2026 uPlus, Nives Lovrić &nbsp;&middot;&nbsp; Obrt za knjigovodstvo i savjetovanje &nbsp;&middot;&nbsp; Zaprešić &nbsp;&middot;&nbsp; Sva prava pridržana.</p>
-    <div class="footer-legal-links">
-      <a href="#">Uvjeti korištenja</a>
-      <a href="#">Politika privatnosti</a>
-    </div>
   </div>
 </footer>
 
@@ -758,43 +622,28 @@
 }());
 </script>
 
-<!-- VIZITKA LIGHTBOX -->
-<div class="vizitka-lb" id="vizitka-lb" onclick="this.classList.remove('open')">
-  <img src="images/VIZITKA.jpg" alt="Vizitka — Nives Lovrić" class="vizitka-lb-img" />
-</div>
-
-<!-- BIO MODAL -->
-<div class="bio-modal-overlay" id="bio-modal" onclick="if(event.target===this)this.classList.remove('open')">
-  <div class="bio-modal" role="dialog" aria-modal="true">
-    <button class="bio-modal-close" onclick="document.getElementById('bio-modal').classList.remove('open')" aria-label="Zatvori">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-    </button>
-    <div class="bio-modal-head">
-      <div class="label">O meni</div>
-      <h3 class="bio-modal-title">Nives Lovrić, <span style="font-weight:400;color:#A08870">mag. oecc.</span></h3>
-    </div>
-    <div class="bio-modal-body">
-      <p>Magistra sam ekonomije s više od 10 godina iskustva u računovodstvu, uključujući rad na poziciji voditeljice računovodstva u proračunskom sektoru. Tijekom karijere stekla sam široko praktično znanje iz financijskog poslovanja, računovodstvenih propisa te svakodnevnih izazova obrtnika, škola i drugih ustanova.</p>
-      <p>Završila sam i pedagoško obrazovanje na Filozofskom fakultetu te stekla zvanje nastavnice ekonomskih predmeta, što mi omogućuje da složene računovodstvene teme objašnjavam jasno i razumljivo, bez nepotrebne stručne terminologije.</p>
-      <p>Kroz obrt uPlus pružam podršku paušalnim obrtnicima, školama i početnicima u računovodstvu, kao i instrukcije iz računovodstva za učenike srednjih ekonomskih škola. Cilj mi je osigurati klijentima sigurnost, jasne informacije i pouzdanu podršku u svakodnevnom poslovanju.</p>
-      <p>Radim u vlastitom poslovnom prostoru u Zaprešiću, gdje održavam savjetovanja i instrukcije te gradim dugoročne odnose temeljene na povjerenju i kvalitetnoj komunikaciji.</p>
-      <p>Svakom klijentu pristupam individualno i profesionalno, s ciljem pronalaska najboljeg rješenja za njegovu situaciju.</p>
-    </div>
-  </div>
-</div>
 <script>
-document.addEventListener('keydown', function(e) {
-  if (e.key === 'Escape') {
-    document.getElementById('bio-modal').classList.remove('open');
-    document.getElementById('vizitka-lb').classList.remove('open');
-  }
-});
 function toggleFaq(btn) {
   var item = btn.closest('.faq-item');
   var isOpen = item.classList.contains('open');
   item.classList.toggle('open');
   btn.setAttribute('aria-expanded', String(!isOpen));
 }
+function toggleMobileNav(btn) {
+  var navEl = btn.closest('nav');
+  var isOpen = navEl.classList.contains('mobile-open');
+  navEl.classList.toggle('mobile-open', !isOpen);
+  btn.setAttribute('aria-expanded', String(!isOpen));
+}
+document.querySelectorAll('.nav-links a').forEach(function (a) {
+  a.addEventListener('click', function () {
+    var navEl = a.closest('nav');
+    if (!navEl) return;
+    navEl.classList.remove('mobile-open');
+    var hamburger = navEl.querySelector('.nav-hamburger');
+    if (hamburger) hamburger.setAttribute('aria-expanded', 'false');
+  });
+});
 function toggleNavDropdown(btn) {
   var dd = btn.closest('.nav-dropdown');
   var isOpen = dd.classList.contains('open');

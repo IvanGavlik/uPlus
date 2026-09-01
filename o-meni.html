@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O meni — uPlus s Nives Lovrić</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Dancing+Script:wght@600&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- PAGE HEADER -->
+<div class="page-hero">
+  <nav>
+    <div class="nav-wrap">
+      <a href="index.html" class="logo">
+        <img src="images/logo-uplus-nav.png" alt="uPlus s Nives Lovrić" class="nav-logo-img" />
+      </a>
+      <div class="nav-links">
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" onclick="toggleNavDropdown(this)" aria-expanded="false">
+            Usluge
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="pausalni-obrti.html">Paušalni obrti</a>
+            <a href="proracunsko-racunovodstvo.html">Proračunsko računovodstvo</a>
+            <a href="instrukcije-racunovodstva.html">Instrukcije iz računovodstva</a>
+          </div>
+        </div>
+        <a href="o-meni.html">O meni</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+      <button type="button" class="nav-hamburger" onclick="toggleMobileNav(this)" aria-label="Otvori izbornik" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="page-hero-content">
+    <a href="index.html" class="page-hero-back">&larr; Početna</a>
+    <div class="label">O meni</div>
+    <div class="page-hero-split">
+      <h1><span class="h2-underline">Nives Lovrić</span></h1>
+      <div class="page-hero-side">
+        <p class="page-hero-lead">Iza svake usluge, savjetovanja i instrukcije stoji osoba s jasnim obrazovanjem, dugogodišnjim iskustvom i profesionalnim pristupom. Upoznajte tko je Nives Lovrić i što njezin rad čini pouzdanim, jasnim i prilagođenim svakom klijentu.</p>
+      </div>
+    </div>
+    <a href="#pregled" class="scroll-down" aria-label="Pomakni se dolje">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    </a>
+  </div>
+</div>
+
+<!-- O MENI CONTENT -->
+<section class="omeni-section" id="pregled">
+  <div class="container">
+    <div class="omeni-bento">
+
+      <!-- Left: photo + identity -->
+      <div class="omeni-left">
+        <div class="omeni-id">
+          <div class="omeni-name">Nives Lovrić</div>
+          <div class="omeni-role">Vlasnica i osnivačica · uPlus</div>
+        </div>
+        <div class="omeni-photo-area">
+          <img src="images/658877332_837743762664508_3341075905555478925_n.jpg" alt="Nives Lovrić" class="omeni-photo" />
+          <div class="omeni-photo-fade"></div>
+          <div class="omeni-photo-inset" onclick="document.getElementById('vizitka-lb').classList.add('open')" style="cursor:zoom-in;">
+            <img src="images/VIZITKA.jpg" alt="Vizitka — Nives Lovrić" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Top right: credentials -->
+      <div class="omeni-bio">
+        <button class="bio-bookmark" onclick="document.getElementById('bio-modal').classList.add('open')" aria-label="Pročitajte cijelu biografiju">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <span>Biografija</span>
+        </button>
+        <div class="cred-list">
+
+          <div class="cred-item">
+            <div class="cred-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <div class="cred-body">
+              <div class="cred-label">Obrazovanje</div>
+              <div class="cred-text">Magistra ekonomije (mag. oecc.), Ekonomski fakultet<br />Pedagoške kompetencije, Filozofski fakultet</div>
+            </div>
+          </div>
+
+          <div class="cred-item">
+            <div class="cred-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <div class="cred-body">
+              <div class="cred-label">Iskustvo</div>
+              <div class="cred-text">10+ godina u računovodstvu · voditeljica računovodstva u proračunskom sektoru</div>
+            </div>
+          </div>
+
+          <div class="cred-item">
+            <div class="cred-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div class="cred-body">
+              <div class="cred-label">Obrt uPlus</div>
+              <div class="cred-text">3+ godine kao vlasnica vlastitog obrta · savjetovanje, računovodstvo i instrukcije</div>
+            </div>
+          </div>
+
+          <div class="cred-item">
+            <div class="cred-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="cred-body">
+              <div class="cred-label">Ured</div>
+              <div class="cred-text">Vlastiti poslovni prostor u Zaprešiću · savjetovanja i instrukcije uživo</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Bottom right: approach -->
+      <div class="omeni-approach">
+        <h3 class="omeni-approach-title">Moj pristup</h3>
+        <p>Dostupnost, povjerenje i prijateljski pristup ono su po čemu želim da me klijenti prepoznaju.</p>
+        <p>Vjerujem da su kvalitetna komunikacija i međusobno povjerenje temelj svake uspješne suradnje.</p>
+        <p>Svojim klijentima pristupam profesionalno, uz želju da suradnja bude jednostavna, jasna i ugodna.</p>
+        <a href="#kontakt" class="btn btn-white">Kontaktirajte me</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- KOME MOGU POMOĆI -->
+<section class="audience-section" id="kome-mogu-pomoci">
+  <div class="audience-inner">
+    <div class="services-head">
+      <div class="label">Kome mogu pomoći</div>
+      <h2 class="h2">Svaki klijent dobiva <span class="h2-underline">pristup</span> kakav <span class="h2-underline">zaslužuje</span>.</h2>
+    </div>
+    <div class="audience-grid">
+
+      <div class="audience-card">
+        <div class="audience-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><path d="M16 3H8a2 2 0 0 0-2 2v2h12V5a2 2 0 0 0-2-2z"/></svg>
+        </div>
+        <h3 class="audience-title">Paušalni obrtnici</h3>
+        <p class="audience-desc">Otvaranje obrta, savjetovanje i kontinuirana podrška — sve na jednom mjestu.</p>
+        <a href="pausalni-obrti.html" class="audience-link">Saznajte više <span>&rarr;</span></a>
+      </div>
+
+      <div class="audience-card">
+        <div class="audience-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h3 class="audience-title">Škole i proračunski korisnici</h3>
+        <p class="audience-desc">Plaće, COP, JOPPD, financijski izvještaji — točno i u roku.</p>
+        <a href="proracunsko-racunovodstvo.html" class="audience-link">Saznajte više <span>&rarr;</span></a>
+      </div>
+
+      <div class="audience-card">
+        <div class="audience-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <h3 class="audience-title">Učenici</h3>
+        <p class="audience-desc">Individualne i grupne instrukcije iz računovodstva — jasno, strpljivo i u vašem tempu.</p>
+        <a href="instrukcije-racunovodstva.html" class="audience-link">Saznajte više <span>&rarr;</span></a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section cs-section" style="background:var(--white);">
+  <div class="container">
+    <div class="cs-head">
+      <div class="label">Recenzije</div>
+      <h2 class="h2">Što kažu <span class="h2-underline">klijenti</span>?</h2>
+    </div>
+  </div>
+  <div class="cs-marquee-wrap">
+    <div class="cs-marquee-track">
+
+      <div class="cs-card">
+        <div class="cs-co">
+          <div class="cs-logo-box" style="background:linear-gradient(135deg,#2A4A7A,#4A6A9A)">D</div>
+          <div><div class="cs-co-name">David</div><div class="cs-co-type">Instrukcije iz računovodstva</div></div>
+        </div>
+        <div class="cs-result-box">"Hvala na trudu i strpljenju kaj ste imali za mene."</div>
+      </div>
+
+      <div class="cs-card">
+        <div class="cs-co">
+          <div class="cs-logo-box" style="background:linear-gradient(135deg,#2A7A53,#3D9970)">I</div>
+          <div><div class="cs-co-name">Ivan</div><div class="cs-co-type">Obrtnik</div></div>
+        </div>
+        <div class="cs-result-box">"Pozdrav, pratim vas i svaka čast na informacijama i brizi oko svih nas koji smo u tome laici."</div>
+      </div>
+
+      <div class="cs-card">
+        <div class="cs-co">
+          <div class="cs-logo-box" style="background:linear-gradient(135deg,#C01660,#E0508A)">S</div>
+          <div><div class="cs-co-name">Sandra</div><div class="cs-co-type">Obrtnica</div></div>
+        </div>
+        <div class="cs-result-box">"Draga Nives, pratim Vaše objave jer su konkretne i razumljive."</div>
+      </div>
+
+      <div class="cs-card">
+        <div class="cs-co">
+          <div class="cs-logo-box" style="background:linear-gradient(135deg,#A86800,#CC8800)">M</div>
+          <div><div class="cs-co-name">Mateja</div><div class="cs-co-type">Obrtnica</div></div>
+        </div>
+        <div class="cs-result-box">"Draga Nives, Fb mi je dovukao vaš profil na fed, a vi ste imali najjednostavnije odgovore na moja goruća pitanja o fiskalizaciji, i zapravo puno pomogli da to sve postavim! Javljam vam samo da znate da nikad ne znate kome ćete pomoći, i hvala vam puno na tome!!"</div>
+      </div>
+
+      <div class="cs-card">
+        <div class="cs-co">
+          <div class="cs-logo-box" style="background:linear-gradient(135deg,#C97040,#E8956A)">A</div>
+          <div><div class="cs-co-name">Ana</div><div class="cs-co-type">Obrtnica</div></div>
+        </div>
+        <div class="cs-result-box">"Draga Nives, hvala ti na podršci i pažnji, divna si. Uz tebe mi je sve bilo jednostavno i bez brige."</div>
+      </div>
+
+      <!-- duplicate set for seamless loop -->
+      <div class="cs-card" aria-hidden="true">
+        <div class="cs-co">
+          <div class="cs-logo-box" style="background:linear-gradient(135deg,#2A4A7A,#4A6A9A)">D</div>
+          <div><div class="cs-co-name">David</div><div class="cs-co-type">Instrukcije iz računovodstva</div></div>
+        </div>
+        <div class="cs-result-box">"Hvala na trudu i strpljenju kaj ste imali za mene."</div>
+      </div>
+
+      <div class="cs-card" aria-hidden="true">
+        <div class="cs-co">
+          <div class="cs-logo-box" style="background:linear-gradient(135deg,#2A7A53,#3D9970)">I</div>
+          <div><div class="cs-co-name">Ivan</div><div class="cs-co-type">Obrtnik</div></div>
+        </div>
+        <div class="cs-result-box">"Pozdrav, pratim vas i svaka čast na informacijama i brizi oko svih nas koji smo u tome laici."</div>
+      </div>
+
+      <div class="cs-card" aria-hidden="true">
+        <div class="cs-co">
+          <div class="cs-logo-box" style="background:linear-gradient(135deg,#C01660,#E0508A)">S</div>
+          <div><div class="cs-co-name">Sandra</div><div class="cs-co-type">Obrtnica</div></div>
+        </div>
+        <div class="cs-result-box">"Draga Nives, pratim Vaše objave jer su konkretne i razumljive."</div>
+      </div>
+
+      <div class="cs-card" aria-hidden="true">
+        <div class="cs-co">
+          <div class="cs-logo-box" style="background:linear-gradient(135deg,#A86800,#CC8800)">M</div>
+          <div><div class="cs-co-name">Mateja</div><div class="cs-co-type">Obrtnica</div></div>
+        </div>
+        <div class="cs-result-box">"Draga Nives, Fb mi je dovukao vaš profil na fed, a vi ste imali najjednostavnije odgovore na moja goruća pitanja o fiskalizaciji, i zapravo puno pomogli da to sve postavim! Javljam vam samo da znate da nikad ne znate kome ćete pomoći, i hvala vam puno na tome!!"</div>
+      </div>
+
+      <div class="cs-card" aria-hidden="true">
+        <div class="cs-co">
+          <div class="cs-logo-box" style="background:linear-gradient(135deg,#C97040,#E8956A)">A</div>
+          <div><div class="cs-co-name">Ana</div><div class="cs-co-type">Obrtnica</div></div>
+        </div>
+        <div class="cs-result-box">"Draga Nives, hvala ti na podršci i pažnji, divna si. Uz tebe mi je sve bilo jednostavno i bez brige."</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="cta-paths" id="kontakt">
+  <div class="cta-paths-inner">
+    <div class="kontakt-grid">
+
+      <!-- Left: heading + form -->
+      <div class="kontakt-left">
+        <div class="label">O meni</div>
+        <h2 class="h2" style="margin-bottom:36px;">Javite se — <span class="h2-underline">tu sam</span> za vaša pitanja.</h2>
+        <form class="kontakt-form" action="mailto:nives.uplus@gmail.com" method="get">
+          <input type="hidden" name="subject" value="Upit — O meni" />
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="ime">Vaše ime</label>
+              <input class="form-input" type="text" id="ime" name="ime" placeholder="Vaše ime i prezime" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">Email</label>
+              <input class="form-input" type="email" id="email" name="email" placeholder="vas@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="telefon">Kontakt telefon</label>
+            <input class="form-input" type="tel" id="telefon" name="telefon" placeholder="Broj telefona (nije obavezno)" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="poruka">Vaša poruka</label>
+            <textarea class="form-textarea" id="poruka" name="body" placeholder="Opišite što trebate..." required></textarea>
+          </div>
+          <button type="submit" class="btn-hero-cta btn-submit-icon" aria-label="Pošaljite upit">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </form>
+      </div>
+
+      <!-- Right: info card + map stacked -->
+      <div class="kontakt-right">
+        <div class="cta-map-info">
+          <h3>Gdje nas naći</h3>
+          <div class="cta-map-detail">
+            <span class="icon">&#128205;</span>
+            <span>Trg Mladosti 13, 10 290 Zaprešić</span>
+          </div>
+          <div class="cta-map-detail">
+            <span class="icon">&#128222;</span>
+            <a href="tel:+385921652918">092 165 2918</a>
+          </div>
+          <div class="cta-map-detail">
+            <span class="icon">&#9993;</span>
+            <a href="mailto:nives.uplus@gmail.com">nives.uplus@gmail.com</a>
+          </div>
+          <div class="cta-map-detail">
+            <span class="icon">&#128337;</span>
+            <span>Po dogovoru</span>
+          </div>
+        </div>
+        <div class="cta-map-embed">
+          <iframe
+            src="https://maps.google.com/maps?q=Trg+Mladosti+13%2C+Zapre%C5%A1i%C4%87%2C+10290%2C+Croatia&t=&z=17&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Lokacija ureda — Zaprešić">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="logo">
+        <img src="images/logo-uplus-footer-white.png" alt="uPlus s Nives Lovrić — obrt za knjigovodstvo i savjetovanje" class="footer-logo-img" />
+      </div>
+      <p>uPlus s Nives Lovrić<br />obrt za knjigovodstvo i savjetovanje<br />vl. Nives Lovrić<br />Zaprešić, Trg mladosti 13</p>
+      <p>OIB: 66920625883<br />MBS: 98615190</p>
+    </div>
+    <div class="footer-col">
+      <h4>Usluge</h4>
+      <ul>
+        <li><a href="pausalni-obrti.html">Paušalni obrti</a></li>
+        <li><a href="proracunsko-racunovodstvo.html">Proračunsko računovodstvo</a></li>
+        <li><a href="instrukcije-racunovodstva.html">Instrukcije iz računovodstva</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Kontakt</h4>
+      <ul>
+        <li><a href="mailto:nives.uplus@gmail.com">nives.uplus@gmail.com</a></li>
+        <li><a href="tel:+385921652918">092 165 2918</a></li>
+        <li>
+          <a href="https://www.facebook.com/profile.php?id=100092866760553" target="_blank" aria-label="Facebook stranica" style="display:inline-flex;align-items:center;gap:8px;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+            Facebook
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/instrukcije.zapresic?utm_source=qr&igsi=NDk5aWM4ZmVuajhm" target="_blank" aria-label="Instagram stranica" style="display:inline-flex;align-items:center;gap:8px;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            Instagram
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-legal">&copy; 2026 uPlus, Nives Lovrić &nbsp;&middot;&nbsp; Obrt za knjigovodstvo i savjetovanje &nbsp;&middot;&nbsp; Zaprešić &nbsp;&middot;&nbsp; Sva prava pridržana.</p>
+  </div>
+</footer>
+
+<!-- VIZITKA LIGHTBOX -->
+<div class="vizitka-lb" id="vizitka-lb" onclick="this.classList.remove('open')">
+  <img src="images/VIZITKA.jpg" alt="Vizitka — Nives Lovrić" class="vizitka-lb-img" />
+</div>
+
+<!-- BIO MODAL -->
+<div class="bio-modal-overlay" id="bio-modal" onclick="if(event.target===this)this.classList.remove('open')">
+  <div class="bio-modal" role="dialog" aria-modal="true">
+    <button class="bio-modal-close" onclick="document.getElementById('bio-modal').classList.remove('open')" aria-label="Zatvori">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="bio-modal-head">
+      <div class="label">O meni</div>
+      <h3 class="bio-modal-title">Nives Lovrić, <span style="font-weight:400;color:#A08870">mag. oecc.</span></h3>
+    </div>
+    <div class="bio-modal-body">
+      <p>Magistra sam ekonomije s više od 10 godina iskustva u računovodstvu, uključujući rad na poziciji voditeljice računovodstva u proračunskom sektoru. Tijekom karijere stekla sam široko praktično znanje iz financijskog poslovanja, računovodstvenih propisa te svakodnevnih izazova obrtnika, škola i drugih ustanova.</p>
+      <p>Završila sam i pedagoško obrazovanje na Filozofskom fakultetu te stekla zvanje nastavnice ekonomskih predmeta, što mi omogućuje da složene računovodstvene teme objašnjavam jasno i razumljivo, bez nepotrebne stručne terminologije.</p>
+      <p>Kroz obrt uPlus pružam podršku paušalnim obrtnicima, školama i početnicima u računovodstvu, kao i instrukcije iz računovodstva za učenike srednjih ekonomskih škola. Cilj mi je osigurati klijentima sigurnost, jasne informacije i pouzdanu podršku u svakodnevnom poslovanju.</p>
+      <p>Radim u vlastitom poslovnom prostoru u Zaprešiću, gdje održavam savjetovanja i instrukcije te gradim dugoročne odnose temeljene na povjerenju i kvalitetnoj komunikaciji.</p>
+      <p>Svakom klijentu pristupam individualno i profesionalno, s ciljem pronalaska najboljeg rješenja za njegovu situaciju.</p>
+      <button type="button" class="btn btn-outline bio-modal-close-btn" onclick="document.getElementById('bio-modal').classList.remove('open')">Zatvori</button>
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    document.getElementById('bio-modal').classList.remove('open');
+    document.getElementById('vizitka-lb').classList.remove('open');
+  }
+});
+function toggleMobileNav(btn) {
+  var navEl = btn.closest('nav');
+  var isOpen = navEl.classList.contains('mobile-open');
+  navEl.classList.toggle('mobile-open', !isOpen);
+  btn.setAttribute('aria-expanded', String(!isOpen));
+}
+document.querySelectorAll('.nav-links a').forEach(function (a) {
+  a.addEventListener('click', function () {
+    var navEl = a.closest('nav');
+    if (!navEl) return;
+    navEl.classList.remove('mobile-open');
+    var hamburger = navEl.querySelector('.nav-hamburger');
+    if (hamburger) hamburger.setAttribute('aria-expanded', 'false');
+  });
+});
+function toggleNavDropdown(btn) {
+  var dd = btn.closest('.nav-dropdown');
+  var isOpen = dd.classList.contains('open');
+  document.querySelectorAll('.nav-dropdown.open').forEach(function (el) {
+    if (el !== dd) { el.classList.remove('open'); el.querySelector('.nav-dropdown-trigger').setAttribute('aria-expanded', 'false'); }
+  });
+  dd.classList.toggle('open', !isOpen);
+  btn.setAttribute('aria-expanded', String(!isOpen));
+}
+document.addEventListener('click', function (e) {
+  document.querySelectorAll('.nav-dropdown.open').forEach(function (dd) {
+    if (!dd.contains(e.target)) {
+      dd.classList.remove('open');
+      dd.querySelector('.nav-dropdown-trigger').setAttribute('aria-expanded', 'false');
+    }
+  });
+});
+</script>
+</body>
+</html>
