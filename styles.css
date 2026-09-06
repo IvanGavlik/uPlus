@@ -1432,6 +1432,15 @@ nav.mobile-open .nav-hamburger span:nth-child(3) { transform: translateY(-7px) r
 @media (max-width: 640px) {
   .form-row { grid-template-columns: 1fr; }
 }
+.form-status {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: -4px 0 0;
+}
+.form-status--error   { color: #C0392B; }
+.form-status--success { color: var(--green-dark); }
+.btn-submit-icon.is-loading { opacity: .6; cursor: not-allowed; pointer-events: none; }
 .choose-list {
   border-top: 1.5px solid rgba(0,0,0,.1);
   margin-bottom: 52px;
@@ -1513,6 +1522,17 @@ nav.mobile-open .nav-hamburger span:nth-child(3) { transform: translateY(-7px) r
   line-height: 1.5;
 }
 .cta-map-detail .icon { flex-shrink: 0; font-size: 15px; }
+.cta-map-detail .icon svg { display: block; color: var(--gray-50); }
+.cta-map-cols {
+  display: flex;
+  gap: 24px;
+}
+.cta-map-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+}
 .cta-map-detail a { color: var(--gray-70); transition: color .15s; }
 .cta-map-detail a:hover { color: var(--black); }
 .cta-map-embed {
