@@ -1,8 +1,8 @@
-﻿Naziv usluge;Maloprodajna cijena;Poseban oblik prodaje usluga (DA/NE);Bazna cijena usluge
-Instrukcije iz računovodstva;45 minuta;15;NE;15
-Pomoć pri učenju i pisanju zadaća;45 min;15;NE;15
-Savjetovanje iz proračunskog računovodsta;60 min;50;NE;50
-Konzultacije-obrt;15 min;35;NE;35
-Savjetovanje-obrt;1 h;50;NE;50
+Naziv usluge;Maloprodajna cijena;Poseban oblik prodaje usluga (DA/NE);Bazna cijena usluge
+Instrukcije iz računovodstva;45 minuta 15;NE;15
+Pomoć pri učenju i pisanju zadaća;45 min 15;NE;15
+Savjetovanje iz proračunskog računovodsta;60 min 50;NE;50
+Konzultacije-obrt;15 min 35;NE;35
+Savjetovanje-obrt;1h 50;NE;50
 Savjetovanje o samostalnom otvaranju obrta;120;NE;100
-Otvaranje obrta i savjetovanje-jednokratno;200,NE;200
+Otvaranje obrta i savjetovanje-jednokratno;200;NE;200
